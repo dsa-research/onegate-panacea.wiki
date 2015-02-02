@@ -3,6 +3,6 @@ The OneGate service allows Virtual Machines guests to push monitoring informatio
 This project extends the OneGate functionality so that Virtual Machines guests can retrieve information of itself and the service it belongs to, and send actions to OpenNebula to reconfigure the service.
 
 The following guides explain how to install, configure and use this component:
-* Installing PANACEA OneGate
-* Preparing VMs and Services to use PANACEA OneGate
-* Using PANACEA OneGate from inside the VM
+* [Installing PANACEA OneGate](https://github.com/dsa-research/onegate-panacea/wiki/Installation)
+* [Preparing VMs and Services to use PANACEA OneGate](https://github.com/dsa-research/onegate-panacea/wiki/Preparing-VMs-and-Services)
+* [Using PANACEA OneGate from inside the VM](https://github.com/dsa-research/onegate-panacea/wiki/Usage)
