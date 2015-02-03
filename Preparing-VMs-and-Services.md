@@ -39,6 +39,8 @@ There are two  basic methods to bootstrap the contents of your cloud from scratc
     * Instantiate the template and install the OS and any additional software
     * Once you are done, shutdown the VM
 
+> Remember to [install the context package](http://docs.opennebula.org/4.10/user/virtual_machine_setup/bcont.html#preparing-the-virtual-machine-image) in the image otherwise contextualization will not work
+
 Once the images are ready, just create VM templates referencing the previous image with the relevant configuration attributes, including default capacity, networking or any other preset needed by your infrastructure.
 
 ## 2. Import OneGate Files
