@@ -49,6 +49,10 @@ In this repository two files are included in the share folder. The onegate scrip
 
 These files have to be imported into OpenNebula using the files tab of the Sunstone interface or running the following commands from the cli.
 
+> This files will be included for the root user of the Virtual Machine, if the onegate command is going to be used as another user, you may want to modify the init.sh script before importing. 
+
+> The init.sh script has been tested with Ubuntu 14.04
+
 ````
 $ oneimage create --type CONTEXT --path $ONEGATE_REPO/share/onegate/onegate --name onegate -d files
 $ oneimage create --type CONTEXT --path $ONEGATE_REPO/share/onegate/init.sh --name init.sh -d files
@@ -64,6 +68,7 @@ $ oneimage list
   11 oneadmin   oneadmin   init.sh         files           1M CX    No rdy     0
   12 oneadmin   oneadmin   onegate         files           1M CX    No rdy     0
 ````
+
 
 ## 3. Add OneGate files to the VM Context
 
