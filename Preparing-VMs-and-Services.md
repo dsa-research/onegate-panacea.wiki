@@ -65,4 +65,18 @@ The OneGate token option in the Context tab of the template has to be enabled, s
 
 # Prepare a Service Template
 
-For more information on how to prepare a Service Template and how the OneFlow component works, please check the following [guide](http://docs.opennebula.org/4.10/advanced_administration/application_flow_and_auto-scaling/oneapps_overview.html)
+OneFlow allows users and administrators to define, execute and manage multi-tiered applications, or services composed of interconnected Virtual Machines with deployment dependencies between them. Each group of Virtual Machines is deployed and managed as a single entity, and is completely integrated with the advanced OpenNebula user and group management.
+
+Benefits
+* Define multi-tiered applications (services) as collection of applications
+* Manage multi-tiered applications as a single entity
+* Automatic execution of services with dependencies
+* Provide configurable services from a catalog and self-service portal
+* Enable tight, efficient administrative control
+* Fine-grained access control for the secure sharing of services with other users
+* Auto-scaling policies based on performance metrics and schedule
+
+For more information on how to prepare a Service Template and how the OneFlow component works, please check the following guides:
+
+* [OneFlow Server Configuration](http://docs.opennebula.org/4.10/advanced_administration/application_flow_and_auto-scaling/appflow_configure.html#appflow-configure)
+* [Managing Multi-Tier Applications](http://docs.opennebula.org/4.10/advanced_administration/application_flow_and_auto-scaling/appflow_use_cli.html#appflow-use-cli)
