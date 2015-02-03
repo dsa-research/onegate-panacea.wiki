@@ -65,4 +65,4 @@ The OneGate token option in the Context tab of the template has to be enabled, s
 
 # Prepare a Service Template
 
-...
+For more information on how to prepare a Service Template and how the OneFlow component works, please check the following [guide](http://docs.opennebula.org/4.10/advanced_administration/application_flow_and_auto-scaling/oneapps_overview.html)
