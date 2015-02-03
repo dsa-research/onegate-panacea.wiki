@@ -77,6 +77,10 @@ The OneGate token option in the Context tab of the template has to be enabled, s
 
 ![](https://github.com/dsa-research/onegate-panacea/blob/master/docs/images/onegate_context.png)
 
+## 5. Check permissions
+
+If this template is going to be used different from oneadmin you will have to change the image and template permissions to allow "others" to use both resources. 
+
 # Prepare a Service Template
 
 OneFlow allows users and administrators to define, execute and manage multi-tiered applications, or services composed of interconnected Virtual Machines with deployment dependencies between them. Each group of Virtual Machines is deployed and managed as a single entity, and is completely integrated with the advanced OpenNebula user and group management.
