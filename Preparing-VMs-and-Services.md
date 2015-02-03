@@ -1,10 +1,30 @@
 # Prepare a Template
 
-## Import an existing image from the Marketplace
+## 1. [Option A] Import an existing image from the Marketplace
 
-## Prepare a custom image
+The easiest way to run your first Virtual Machine is importing one of the available pristine images in the Marketplace:
 
-# Import OneGate Files
+* [Ubuntu 14.04](https://marketplace.c12g.com/appliance/53e7c1b28fb81d6a69000003)
+* [CentOS 6.5](https://marketplace.c12g.com/appliance/53e767ba8fb81d6a69000001)
+* [CentOS 7](https://marketplace.c12g.com/appliance/53e7bf928fb81d6a69000002)
+* [Debian 7](https://marketplace.c12g.com/appliance/53e7c2e38fb81d6a69000004)
+
+These images have already been contextualized and a template referencing the image will be automatically generated in OpenNebula
+
+### Define a Network Interface
+
+After importing one of the previous images you will have to define an interface, otherwise you will not be able to interact with the VM
+
+### SSH Keys
+
+There is no password for the root account. To access the Virtual Machine, add an SSH public key to each and ssh to the root account. You can add a different ssh key for each user in the users tab of the Sunstone interface. When a user instantiate the template her key will be automatically injected in the Virtual Machine.
+
+The user will be also able to provide a ssh key from her Sunstone view
+
+
+## 1. [Option B] Prepare a custom image
+
+## 2. Import OneGate Files
 
 In this repository two files are included in the share folder. The onegate script contains the command line interface to easily interact with the OneGate server and the init.sh script initializes the environment variables that will be used by the onegate command.
 
@@ -26,10 +46,14 @@ $ oneimage list
   12 oneadmin   oneadmin   onegate         files           1M CX    No rdy     0
 ````
 
-## Add OneGate files to the VM Context
+## 3. Add OneGate files to the VM Context
 
 After that, we have to include these files in the VM Template, this can be achieved by updating the template and clicking in the Context tab. Therefore, these files will be included in the CDROM context of the Virtual Machine and will be available inside the Virtual Machine.
 
-## Enable OneGate in the Template
+## 4. Enable OneGate in the Template
 
 The OneGate token option in the Context tab of the template has to be enabled, so that the required information  to interact with the OneGate server (auth token and endpoint) will be injected in the CDROM context
+
+# Prepare a Service Template
+
+...
