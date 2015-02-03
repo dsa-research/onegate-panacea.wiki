@@ -9,7 +9,9 @@ The easiest way to run your first Virtual Machine is importing one of the availa
 * [CentOS 7](https://marketplace.c12g.com/appliance/53e7bf928fb81d6a69000002)
 * [Debian 7](https://marketplace.c12g.com/appliance/53e7c2e38fb81d6a69000004)
 
-These images have already been contextualized and a template referencing the image will be automatically generated in OpenNebula
+These images have already been contextualized and a template referencing the image will be automatically generated in OpenNebula. To import of these images can be done from the Marketplace tab of the Sunstone interface.
+
+![](https://github.com/dsa-research/onegate-panacea/blob/master/docs/images/marketplace_ubuntu.png)
 
 ### Define a Network Interface
 
@@ -19,8 +21,11 @@ After importing one of the previous images you will have to define an interface,
 
 There is no password for the root account. To access the Virtual Machine, add an SSH public key to each and ssh to the root account. You can add a different ssh key for each user in the users tab of the Sunstone interface. When a user instantiate the template her key will be automatically injected in the Virtual Machine.
 
+![](https://github.com/dsa-research/onegate-panacea/blob/master/docs/images/admin_ssh.png)
+
 The user will be also able to provide a ssh key from her Sunstone view
 
+![](https://github.com/dsa-research/onegate-panacea/blob/master/docs/images/cloud_ssh.png)
 
 ## 1. [Option B] Prepare a custom image
 
@@ -50,9 +55,13 @@ $ oneimage list
 
 After that, we have to include these files in the VM Template, this can be achieved by updating the template and clicking in the Context tab. Therefore, these files will be included in the CDROM context of the Virtual Machine and will be available inside the Virtual Machine.
 
+![](https://github.com/dsa-research/onegate-panacea/blob/master/docs/images/onegate_context.png)
+
 ## 4. Enable OneGate in the Template
 
 The OneGate token option in the Context tab of the template has to be enabled, so that the required information  to interact with the OneGate server (auth token and endpoint) will be injected in the CDROM context
+
+![](https://github.com/dsa-research/onegate-panacea/blob/master/docs/images/onegate_context.png)
 
 # Prepare a Service Template
 
