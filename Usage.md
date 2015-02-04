@@ -26,7 +26,17 @@ The available commands are the following:
     $ onegate service scale --role ROLE --cardinality CARDINALITY
 ````
 
-## Retrieving information of the VM
+With the appropriate policies implemented in the service, these mechanisms allow services to be self-managed, enabling self-configuration, self-healing, self-optimization and self-protection.
+
+## Self Awareness
+
+There are several actions available to retrieve information of the Virtual Machine and the Service it belongs to. A Virtual Machine can also retrieve information of other Virtual Machines that are part of the Service.
+
+### Retrieving information of the VM
+
+Using the `onegate vm show` command the information of the Virtual Machine will be retrieved. For a detailed version use the `--json` option and all the information will be returned in JSON format.
+
+If no argument is provided the information of the current Virtual Machine will be retrieved, optionally a VM ID can be provided to retrieve the information of a specific Virtual Machine.
 
 ````
 $ onegate vm show
@@ -36,7 +46,9 @@ STATE               : RUNNING
 IP                  : 192.168.122.23
 ````
 
-## Retrieving information of the Service
+### Retrieving information of the Service
+
+Using the `onegate service show` command the information of the Service will be retrieved. For a detailed version use the `--json` option and all the information will be returned in JSON format.
 
 ````
 $ onegate service show
@@ -56,7 +68,9 @@ NAME                : slave_0_(service_1)
 STATE               : RUNNING
 ````
 
-## Updating the VM Information
+### Updating the VM Information
+
+The Virtual Machine can update the information of itself or other Virtual Machine of the Service. This information can be retrieved from any of the Virtual Machines. For example, the master Virtual Machine can change the `ACTIVE` attribute from one Virtual Machine to another one. Then, this information can be used to trigger any kind of action in the other Virtual Machine.
 
 ````
 $ onegate vm update 9 --data ACTIVE=YES
@@ -83,6 +97,10 @@ $ onegate vm show 9 --json
   }
 }
 ````
+
+## Self Configuration
+
+There are several actions to adapt the Service to a given situation. Actions on any of the Virtual Machines can be performed individually. Also, the size of the service can customized just specifying a cardinality for each of the roles.
 
 ## Performing actions on a VM
 
