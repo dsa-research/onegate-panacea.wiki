@@ -70,7 +70,9 @@ STATE               : RUNNING
 
 ### Updating the VM Information
 
-The Virtual Machine can update the information of itself or other Virtual Machine of the Service. This information can be retrieved from any of the Virtual Machines. For example, the master Virtual Machine can change the `ACTIVE` attribute from one Virtual Machine to another one. Then, this information can be used to trigger any kind of action in the other Virtual Machine.
+The Virtual Machine can update the information of itself or other Virtual Machine of the Service. This information can be retrieved from any of the Virtual Machines. 
+
+For example, the master Virtual Machine can change the `ACTIVE` attribute from one Virtual Machine to another one. Then, this information can be used to trigger any kind of action in the other Virtual Machine.
 
 ````
 $ onegate vm update 9 --data ACTIVE=YES
@@ -104,11 +106,40 @@ There are several actions to adapt the Service to a given situation. Actions on 
 
 ## Performing actions on a VM
 
+One of the following actions can be performed in any of the Virtual Machines of the Service. If no argument is provided the action will be performed on the current Virtual Machine, optionally a VM ID.
+
+* `onegate resume`: Resumes the execution of the a saved VM. 
+    States: STOPPED, SUSPENDED, UNDEPLOYED, POWEROFF
+* `onegate stop`: Stops a running VM. The VM state is saved and transferred back to the front-end along with the disk files. 
+    States: RUNNING
+* `onegate suspend`:  Saves a running VM. It is the same as 'onevm stop', but the files are left in the remote machine to later restart the VM there (i.e. the resources are not freed and there is no need to re-schedule the VM).
+    States: RUNNING
+* `onegate delete`: Deletes the given VM. Using --recreate resubmits the VM. With --hard it unplugs the VM.
+    States: ANY
+* `onegate shutdown`: Shuts down the given VM. The VM life cycle will end. With --hard it unplugs the VM.
+    States: RUNNING, UNKNOWN (with --hard)
+* `onegate reboot`: Reboots the given VM, this is equivalent to execute the reboot command from the VM console. The VM will be ungracefully rebooted if --hard is used.
+    States: RUNNING
+* `onegate poweroff`: Powers off the given VM. The VM will remain in the poweroff state, and can be powered on with the `onegate vm resume` command.
+    States: RUNNING
+* `onegate resubmit`: Resubmits the VM to PENDING state to re-deploy a fresh copy of the same VM.
+    States: ANY
+* `onegate resched`: Sets the rescheduling flag for the VM. The VM will be moved to a different host based on the scheduling policies.
+    States: RUNNING
+* `onegate unresched`:  Unsets the rescheduling flag for the VM.
+    States: RUNNING
+* `onegate hold`: Sets the given VM on hold. A VM on hold is not scheduled until it is released.
+    States: PENDING
+* `onegate release`: Releases a VM on hold. See 'onevm hold'
+    States: HOLD
+
 ````
 $ onegate vm shutdown --hard 9
 ````
 
 ## Change Service cardinality
+
+The number of Virtual Machines of a Service can be also modified from any of the Virtual Machines that have access to the OneGate Server. The Virtual Machines of Services are grouped in roles and each role has a cardinality (number of Virtual Machines). This cardinality can be increased or decreased, in case the given cardinality is lower than the current one, Virtual Machines will shutdown to meet the given number. If the cardinality is greater than the current one, new Virtual Machines will be instantiated using the template associated to the role.
 
 ````
 $ onegate service scale --role slave --cardinality 2
