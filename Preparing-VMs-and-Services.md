@@ -74,7 +74,7 @@ $ oneimage list
 
 After that, we have to include these files in the VM Template, this can be achieved by updating the template and clicking in the Context tab. Therefore, these files will be included in the CDROM context of the Virtual Machine and will be available inside the Virtual Machine.
 
-![](https://github.com/dsa-research/onegate-panacea/blob/master/docs/images/onegate_context.png)
+![](https://github.com/dsa-research/onegate-panacea/blob/master/docs/images/files_context.png)
 
 ## 4. Enable OneGate in the Template
 
