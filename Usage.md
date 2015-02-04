@@ -1,8 +1,10 @@
 After [preparing the Virtual Machines and Services](https://github.com/dsa-research/onegate-panacea/wiki/Preparing-VMs-and-Services), Virtual Machines belonging to one of these services will be able to interact with the OneGate server using a simple command line interface.
 
-The available commands are the following:
+Available commands and usage are shown with `onegate -h`:
 
 ````
+$ onegate -h
+Available commands
     $ onegate vm show [VMID] [--json]
 
     $ onegate vm update [VMID] --data KEY=VALUE[\nKEY2=VALUE2]
