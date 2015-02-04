@@ -102,7 +102,7 @@ $ onegate vm show 9 --json
 
 ## Self Configuration
 
-There are several actions to adapt the Service to a given situation. Actions on any of the Virtual Machines can be performed individually. Also, the size of the service can customized just specifying a cardinality for each of the roles.
+There are several actions to adapt the Service to a given situation. Actions on any of the Virtual Machines can be performed individually. Also, the size of the service can be customized just specifying a cardinality for each of the roles.
 
 ### Performing actions on a VM
 
