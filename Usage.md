@@ -106,7 +106,7 @@ There are several actions to adapt the Service to a given situation. Actions on 
 
 ### Performing actions on a VM
 
-One of the following actions can be performed in any of the Virtual Machines of the Service. If no argument is provided the action will be performed on the current Virtual Machine, optionally a VM ID.
+One of the following actions can be performed in any of the Virtual Machines of the Service. Again, if no VM ID is provided as argument, the action will be performed on the current Virtual Machine.
 
 * `onegate resume`: Resumes the execution of the a saved VM.
  
