@@ -151,7 +151,7 @@ $ onegate vm shutdown --hard 9
 
 ### Change Service cardinality
 
-The number of Virtual Machines of a Service can be also modified from any of the Virtual Machines that have access to the OneGate Server. The Virtual Machines of Services are grouped in roles and each role has a cardinality (number of Virtual Machines). This cardinality can be increased or decreased, in case the given cardinality is lower than the current one, Virtual Machines will shutdown to meet the given number. If the cardinality is greater than the current one, new Virtual Machines will be instantiated using the template associated to the role.
+The number of Virtual Machines of a Service can be also modified from any of the Virtual Machines that have access to the OneGate Server. The Virtual Machines of Services are grouped in roles and each role has a cardinality (number of Virtual Machines). This cardinality can be increased or decreased, in case the given cardinality is lower than the current one, Virtual Machines will be shut down to meet the given number. If the cardinality is greater than the current one, new Virtual Machines will be instantiated using the template associated to the role.
 
 ````
 $ onegate service scale --role slave --cardinality 2
