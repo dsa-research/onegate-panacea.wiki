@@ -15,7 +15,7 @@ These images have already been contextualized and a template referencing the ima
 
 ### Define a Network Interface
 
-After importing one of the previous images you will have to define an interface, otherwise you will not be able to interact with the VM.
+After importing one of the previous images you will have to define a network interface, otherwise you will not be able to interact with the VM.
 
 ### SSH Keys
 
