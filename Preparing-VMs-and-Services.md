@@ -84,7 +84,7 @@ The OneGate token option in the Context tab of the template has to be enabled, s
 
 ## 5. Check permissions
 
-If this template is going to be used different from oneadmin you will have to change the image and template permissions to allow "others" to use both resources. 
+If this template is going to be used by other users than oneadmin you will have to change the image and template permissions to allow "others" to use both resources. 
 
 # Prepare a Service Template
 
