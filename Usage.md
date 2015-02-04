@@ -8,18 +8,18 @@ The available commands are the following:
     $ onegate vm update [VMID] --data KEY=VALUE[\nKEY2=VALUE2]
 
     $ onegate vm ACTION VMID
-        $ onegate resume [VMID]
-        $ onegate stop [VMID]
-        $ onegate suspend [VMID]
-        $ onegate delete [VMID] [--hard]
-        $ onegate shutdown [VMID] [--hard]
-        $ onegate reboot [VMID] [--hard]
-        $ onegate poweroff [VMID] [--hard]
-        $ onegate resubmit [VMID]
-        $ onegate resched [VMID]
-        $ onegate unresched [VMID]
-        $ onegate hold [VMID]
-        $ onegate release [VMID]
+        $ onegate vm resume [VMID]
+        $ onegate vm stop [VMID]
+        $ onegate vm suspend [VMID]
+        $ onegate vm delete [VMID] [--hard]
+        $ onegate vm shutdown [VMID] [--hard]
+        $ onegate vm reboot [VMID] [--hard]
+        $ onegate vm poweroff [VMID] [--hard]
+        $ onegate vm resubmit [VMID]
+        $ onegate vm resched [VMID]
+        $ onegate vm unresched [VMID]
+        $ onegate vm hold [VMID]
+        $ onegate vm release [VMID]
 
     $ onegate service show [--json]
 
@@ -108,40 +108,40 @@ There are several actions to adapt the Service to a given situation. Actions on 
 
 One of the following actions can be performed in any of the Virtual Machines of the Service. Again, if no VM ID is provided as argument, the action will be performed on the current Virtual Machine.
 
-* `onegate resume`: Resumes the execution of the a saved VM.
+* `onegate vm resume`: Resumes the execution of the a saved VM.
  
     Valid states: STOPPED, SUSPENDED, UNDEPLOYED, POWEROFF
-* `onegate stop`: Stops a running VM. The VM state is saved and transferred back to the front-end along with the disk files. 
+* `onegate vm stop`: Stops a running VM. The VM state is saved and transferred back to the front-end along with the disk files. 
 
     Valid states: RUNNING
-* `onegate suspend`:  Saves a running VM. It is the same as `onevm stop`, but the files are left in the remote machine to later restart the VM there (i.e. the resources are not freed and there is no need to re-schedule the VM).
+* `onegate vm suspend`:  Saves a running VM. It is the same as `onegate vm stop`, but the files are left in the remote machine to later restart the VM there (i.e. the resources are not freed and there is no need to re-schedule the VM).
 
     Valid states: RUNNING
-* `onegate delete`: Deletes the given VM. Using --recreate resubmits the VM. With --hard it unplugs the VM.
+* `onegate vm delete`: Deletes the given VM. Using --recreate resubmits the VM. With --hard it unplugs the VM.
 
     Valid states: ANY
-* `onegate shutdown`: Shuts down the given VM. The VM life cycle will end. With --hard it unplugs the VM.
+* `onegate vm shutdown`: Shuts down the given VM. The VM life cycle will end. With --hard it unplugs the VM.
 
     Valid states: RUNNING, UNKNOWN (with --hard)
-* `onegate reboot`: Reboots the given VM, this is equivalent to execute the reboot command from the VM console. The VM will be ungracefully rebooted if --hard is used.
+* `onegate vm reboot`: Reboots the given VM, this is equivalent to execute the reboot command from the VM console. The VM will be ungracefully rebooted if --hard is used.
 
     Valid states: RUNNING
-* `onegate poweroff`: Powers off the given VM. The VM will remain in the poweroff state, and can be powered on with the `onegate vm resume` command.
+* `onegate vm poweroff`: Powers off the given VM. The VM will remain in the poweroff state, and can be powered on with the `onegate vm resume` command.
 
     Valid states: RUNNING
-* `onegate resubmit`: Resubmits the VM to PENDING state to re-deploy a fresh copy of the same VM.
+* `onegate vm resubmit`: Resubmits the VM to PENDING state to re-deploy a fresh copy of the same VM.
 
     Valid states: ANY
-* `onegate resched`: Sets the rescheduling flag for the VM. The VM will be moved to a different host based on the scheduling policies.
+* `onegate vm resched`: Sets the rescheduling flag for the VM. The VM will be moved to a different host based on the scheduling policies.
 
     Valid states: RUNNING
-* `onegate unresched`:  Unsets the rescheduling flag for the VM.
+* `onegate vm unresched`:  Unsets the rescheduling flag for the VM.
 
     Valid states: RUNNING
-* `onegate hold`: Sets the given VM on hold. A VM on hold is not scheduled until it is released.
+* `onegate vm hold`: Sets the given VM on hold. A VM on hold is not scheduled until it is released.
 
     Valid states: PENDING
-* `onegate release`: Releases a VM on hold. See `onevm hold`
+* `onegate vm release`: Releases a VM on hold. See `onegate vm hold`
 
     Valid states: HOLD
 
