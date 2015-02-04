@@ -114,7 +114,7 @@ One of the following actions can be performed in any of the Virtual Machines of 
 * `onegate stop`: Stops a running VM. The VM state is saved and transferred back to the front-end along with the disk files. 
 
     Valid states: RUNNING
-* `onegate suspend`:  Saves a running VM. It is the same as 'onevm stop', but the files are left in the remote machine to later restart the VM there (i.e. the resources are not freed and there is no need to re-schedule the VM).
+* `onegate suspend`:  Saves a running VM. It is the same as `onevm stop`, but the files are left in the remote machine to later restart the VM there (i.e. the resources are not freed and there is no need to re-schedule the VM).
 
     Valid states: RUNNING
 * `onegate delete`: Deletes the given VM. Using --recreate resubmits the VM. With --hard it unplugs the VM.
@@ -141,7 +141,7 @@ One of the following actions can be performed in any of the Virtual Machines of 
 * `onegate hold`: Sets the given VM on hold. A VM on hold is not scheduled until it is released.
 
     Valid states: PENDING
-* `onegate release`: Releases a VM on hold. See 'onevm hold'
+* `onegate release`: Releases a VM on hold. See `onevm hold`
 
     Valid states: HOLD
 
