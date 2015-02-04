@@ -45,9 +45,9 @@ Once the images are ready, just create VM templates referencing the previous ima
 
 ## 2. Import OneGate Files
 
-In this repository two files are included in folder `share`. The onegate script contains the command line interface to easily interact with the OneGate server and the init.sh script initializes the environment variables that will be used by the onegate command.
+In this repository two files are included in the `share` folder. The `onegate` script contains the command line interface to easily interact with the OneGate server, while the `init.sh` script initializes the environment variables that will be used by the `onegate` command.
 
-These files have to be imported into OpenNebula using the files tab of the Sunstone interface or running the following commands from the cli.
+These files have to be imported into OpenNebula using the Files tab of the Sunstone interface or running the following commands from the CLI:
 
 > This files will be included for the root user of the Virtual Machine, if the onegate command is going to be used as another user, you may want to modify the init.sh script before importing. 
 
