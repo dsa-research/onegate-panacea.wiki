@@ -35,7 +35,7 @@ There are two  basic methods to bootstrap the contents of your cloud from scratc
 * **Install within OpenNebula**. You can also use OpenNebula to prepare the images for your cloud. The process will be as follows:
     * Add the installation medium to a OpenNebula datastore. Usually it will be a OS installation CD-ROM/DVD.
     * Create a DATABLOCK image of the desired capacity to install the OS. Once created change its type to OS and make it persistent.
-    * Create a new template using the previous two images. Make sure to set the OS/BOOT parameter to cdrom and enable the VNC console.
+    * Create a new template using the previous two images. Make sure to set the OS/BOOT parameter to CDROM and enable the VNC console.
     * Instantiate the template and install the OS and any additional software
     * Once you are done, shutdown the VM
 
@@ -78,7 +78,7 @@ After that, we have to include these files in the VM Template, this can be achie
 
 ## 4. Enable OneGate in the Template
 
-The OneGate token option in the Context tab of the template has to be enabled, so that the required information  to interact with the OneGate server (auth token and endpoint) will be injected in the CDROM context
+The OneGate token option in the Context tab of the template has to be enabled, so that the required information  to interact with the OneGate server (auth token and endpoint) will be injected in the CDROM context.
 
 ![](https://github.com/dsa-research/onegate-panacea/blob/master/docs/images/onegate_context.png)
 
