@@ -36,7 +36,7 @@ There are several actions available to retrieve information of the Virtual Machi
 
 Using the `onegate vm show` command the information of the Virtual Machine will be retrieved. For a detailed version use the `--json` option and all the information will be returned in JSON format.
 
-If no argument is provided the information of the current Virtual Machine will be retrieved, optionally a VM ID can be provided to retrieve the information of a specific Virtual Machine.
+If no argument is provided, the information of the current Virtual Machine will be retrieved. Alternatively, a VM ID can be provided to retrieve the information of a specific Virtual Machine.
 
 ````
 $ onegate vm show
