@@ -27,6 +27,10 @@ The user will be also able to provide a SSH key from her Sunstone view:
 
 ![](https://github.com/dsa-research/onegate-panacea/blob/master/docs/images/cloud_ssh.png)
 
+This guide will show you how to modify this image, installing packages and changing the configuration, and then saving it to a new template so other users can use it:
+
+[Preparing resources for other users](http://docs.opennebula.org/4.10/administration/sunstone_gui/vdc_admin_view.html#prepare-resources-for-other-users)
+
 ## 1. [Option B] Prepare a custom image
 
 There are two  basic methods to bootstrap the contents of your cloud from scratch, namely:
