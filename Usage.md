@@ -28,7 +28,7 @@ The available commands are the following:
 
 With the appropriate policies implemented in the service, these mechanisms allow services to be self-managed, enabling self-configuration, self-healing, self-optimization and self-protection.
 
-## Self Awareness
+## Self-Awareness
 
 There are several actions available to retrieve information of the Virtual Machine and the Service it belongs to. A Virtual Machine can also retrieve information of other Virtual Machines that are part of the Service.
 
@@ -100,7 +100,7 @@ $ onegate vm show 9 --json
 }
 ````
 
-## Self Configuration
+## Self-Configuration
 
 There are several actions to adapt the Service to a given situation. Actions on any of the Virtual Machines can be performed individually. Also, the size of the service can be customized just specifying a cardinality for each of the roles.
 
