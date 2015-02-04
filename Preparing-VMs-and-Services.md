@@ -19,11 +19,11 @@ After importing one of the previous images you will have to define an interface,
 
 ### SSH Keys
 
-There is no password for the root account. To access the Virtual Machine, add an SSH public key to each and ssh to the root account. You can add a different ssh key for each user in the users tab of the Sunstone interface. When a user instantiate the template her key will be automatically injected in the Virtual Machine.
+To access the Virtual Machine, as root, first add an SSH public key to it. You can add a different SSH key for each user in the Users tab of the Sunstone interface. When a user instantiates the template, her key will be automatically injected in the Virtual Machine.
 
 ![](https://github.com/dsa-research/onegate-panacea/blob/master/docs/images/admin_ssh.png)
 
-The user will be also able to provide a ssh key from her Sunstone view
+The user will be also able to provide a SSH key from her Sunstone view:
 
 ![](https://github.com/dsa-research/onegate-panacea/blob/master/docs/images/cloud_ssh.png)
 
