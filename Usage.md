@@ -110,40 +110,40 @@ One of the following actions can be performed in any of the Virtual Machines of 
 
 * `onegate resume`: Resumes the execution of the a saved VM.
  
-    States: STOPPED, SUSPENDED, UNDEPLOYED, POWEROFF
+    Valid states: STOPPED, SUSPENDED, UNDEPLOYED, POWEROFF
 * `onegate stop`: Stops a running VM. The VM state is saved and transferred back to the front-end along with the disk files. 
 
-    States: RUNNING
+    Valid states: RUNNING
 * `onegate suspend`:  Saves a running VM. It is the same as 'onevm stop', but the files are left in the remote machine to later restart the VM there (i.e. the resources are not freed and there is no need to re-schedule the VM).
 
-    States: RUNNING
+    Valid states: RUNNING
 * `onegate delete`: Deletes the given VM. Using --recreate resubmits the VM. With --hard it unplugs the VM.
 
-    States: ANY
+    Valid states: ANY
 * `onegate shutdown`: Shuts down the given VM. The VM life cycle will end. With --hard it unplugs the VM.
 
-    States: RUNNING, UNKNOWN (with --hard)
+    Valid states: RUNNING, UNKNOWN (with --hard)
 * `onegate reboot`: Reboots the given VM, this is equivalent to execute the reboot command from the VM console. The VM will be ungracefully rebooted if --hard is used.
 
-    States: RUNNING
+    Valid states: RUNNING
 * `onegate poweroff`: Powers off the given VM. The VM will remain in the poweroff state, and can be powered on with the `onegate vm resume` command.
 
-    States: RUNNING
+    Valid states: RUNNING
 * `onegate resubmit`: Resubmits the VM to PENDING state to re-deploy a fresh copy of the same VM.
 
-    States: ANY
+    Valid states: ANY
 * `onegate resched`: Sets the rescheduling flag for the VM. The VM will be moved to a different host based on the scheduling policies.
 
-    States: RUNNING
+    Valid states: RUNNING
 * `onegate unresched`:  Unsets the rescheduling flag for the VM.
 
-    States: RUNNING
+    Valid states: RUNNING
 * `onegate hold`: Sets the given VM on hold. A VM on hold is not scheduled until it is released.
 
-    States: PENDING
+    Valid states: PENDING
 * `onegate release`: Releases a VM on hold. See 'onevm hold'
 
-    States: HOLD
+    Valid states: HOLD
 
 ````
 $ onegate vm shutdown --hard 9
