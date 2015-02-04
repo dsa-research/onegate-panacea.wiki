@@ -9,7 +9,7 @@ The easiest way to run your first Virtual Machine is importing one of the availa
 * [CentOS 7](https://marketplace.c12g.com/appliance/53e7bf928fb81d6a69000002)
 * [Debian 7](https://marketplace.c12g.com/appliance/53e7c2e38fb81d6a69000004)
 
-These images have already been contextualized and a template referencing the image will be automatically generated in OpenNebula. To import these images, use the Marketplace tab of the Sunstone interface.
+These images have already been contextualized and a template referencing the image will be automatically generated in OpenNebula. You can import these images from the Marketplace tab of the Sunstone interface.
 
 ![](https://github.com/dsa-research/onegate-panacea/blob/master/docs/images/marketplace_ubuntu.png)
 
