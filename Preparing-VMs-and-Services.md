@@ -90,7 +90,7 @@ If this template is going to be used by other users than oneadmin you will have 
 
 OneFlow allows users and administrators to define, execute and manage multi-tiered applications, or services composed of interconnected Virtual Machines with deployment dependencies between them. Each group of Virtual Machines is deployed and managed as a single entity, and is completely integrated with the advanced OpenNebula user and group management.
 
-Benefits
+Benefits:
 * Define multi-tiered applications (services) as collection of applications
 * Manage multi-tiered applications as a single entity
 * Automatic execution of services with dependencies
